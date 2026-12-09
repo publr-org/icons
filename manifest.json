@@ -59,6 +59,10 @@
       "file": "audio.svg"
     },
     {
+      "name": "bell",
+      "file": "bell.svg"
+    },
+    {
       "name": "bleed-both",
       "file": "bleed-both.svg"
     },
